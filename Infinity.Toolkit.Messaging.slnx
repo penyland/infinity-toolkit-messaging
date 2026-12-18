@@ -8,6 +8,7 @@
   </Folder>
   <Folder Name="/src/">
     <Project Path="../infinity-toolkit/src/Infinity.Toolkit.Handlers/Infinity.Toolkit.Handlers.csproj" />
+    <Project Path="../infinity-toolkit/src/Infinity.Toolkit/Infinity.Toolkit.csproj" />
     <Project Path="src/Infinity.Toolkit.Messaging.AzureServiceBus/Infinity.Toolkit.Messaging.AzureServiceBus.csproj" />
     <Project Path="src/Infinity.Toolkit.Messaging/Infinity.Toolkit.Messaging.csproj" />
   </Folder>

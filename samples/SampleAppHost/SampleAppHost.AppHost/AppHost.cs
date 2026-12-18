@@ -20,7 +20,7 @@ var topic2 = serviceBus
     .AddServiceBusTopic("toolkit-development2")
         .AddServiceBusSubscription("subscription2");
 
-builder.AddProject<Projects.AzureServiceBusMessagingSample>("azureServiceBusSample")
+builder.AddDotnetProject("azureServiceBusSample", "../AzureServiceBusMessagingSample")
     .WithReference(serviceBus, "AzureServiceBus").WaitFor(serviceBus);
 
 var connectionString = builder.AddConnectionString("ServiceBus");
